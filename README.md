@@ -1,5 +1,7 @@
 # Best Cloud Computers MCP server
 
+[![AllMCPs Verified](https://allmcps.com/api/badge/best-cloud-computers)](https://allmcps.com/mcp/best-cloud-computers?verify=258e16e4-4c20-4933-8069-17dda739fdd2)
+
 Find a cloud server or VPS for your AI agent, from your AI agent.
 
 This is a hosted, read-only [MCP](https://modelcontextprotocol.io) server for [Best Cloud Computers](https://bestcloudcomputers.com), a comparison of cloud computers, VPS and agent sandboxes for running AI agents.
