@@ -1,0 +1,10 @@
+{
+  "name": "bestcloudcomputers",
+  "version": "1.0.0",
+  "description": "Find a cloud server or VPS for your AI agent: prices checked at the source, real 24-hour tests.",
+  "mcpServers": {
+    "bestcloudcomputers": {
+      "httpUrl": "https://mcp.bestcloudcomputers.com/mcp"
+    }
+  }
+}
